@@ -1,0 +1,38 @@
+# Core LangChain
+langchain
+langchain-core
+langchain-community
+
+# Mistral LLM
+langchain-mistralai
+
+# Search Tool
+tavily-python
+
+# Environment Variables
+python-dotenv
+
+# HTTP Requests
+requests
+
+# HTML Parsing
+beautifulsoup4
+lxml
+
+# Optional (helps parse HTML)
+html5lib
+
+# Token Counting (used by some LangChain components)
+tiktoken
+
+# Rich Terminal Output
+rich
+
+# Data Validation
+pydantic
+
+# Async HTTP (used by many libraries)
+httpx
+
+# Retry utilities
+tenacity
