@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
   <img src="https://img.shields.io/badge/Mistral%20AI-FA520F?style=for-the-badge&logo=mistralai&logoColor=white" />
   <img src="https://img.shields.io/badge/Tavily-6C5CFF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Active%20Development-22c55e?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open%20Source-💜-6C5CFF?style=for-the-badge" />
 </p>
 
 </div>
@@ -104,11 +104,12 @@ flowchart LR
 
 ```
 ResearchMind/
-├── app.py            # Streamlit application (UI + pipeline runner)
-├── agents.py          # Agent builders, writer/critic chains, URL extraction
-├── tools.py            # web_search (Tavily) + scrape_url (requests/BS4)
+├── agents.py            # Agent builders, writer/critic chains, URL extraction
+├── app.py               # Streamlit application (UI + pipeline runner)
 ├── pipeline.py          # CLI entry point for running the pipeline standalone
+├── tools.py             # web_search (Tavily) + scrape_url (requests/BS4)
 ├── requirements.txt
+├── .env.example
 └── README.md
 ```
 
@@ -116,21 +117,17 @@ ResearchMind/
 
 ## 🔧 Installation
 
+This project uses **[uv](https://docs.astral.sh/uv/)** as the package manager.
+
 ```bash
 git clone https://github.com/SalikAhmad702/ResearchMind.git
 cd ResearchMind
 
-python -m venv venv
-
-# Windows
-venv\Scripts\activate
-# macOS/Linux
-source venv/bin/activate
-
-pip install -r requirements.txt
+uv venv
+uv pip install -r requirements.txt
 ```
 
-Create a `.env` file with your API keys:
+Create a `.env` file (see `.env.example`) with your API keys:
 ```
 MISTRAL_API_KEY=your_api_key_here
 TAVILY_API_KEY=your_api_key_here
@@ -138,12 +135,12 @@ TAVILY_API_KEY=your_api_key_here
 
 Then run the app:
 ```bash
-streamlit run app.py
+uv run streamlit run app.py
 ```
 
 Or run the pipeline standalone from the terminal:
 ```bash
-python pipeline.py
+uv run python pipeline.py
 ```
 
 <br/>
